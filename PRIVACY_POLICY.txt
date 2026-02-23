@@ -1,0 +1,73 @@
+QR & Barcode Scanner Pro - Privacy Policy
+
+Effective Date: February 21, 2026
+
+1. Introduction
+QR & Barcode Scanner Pro ("App") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information.
+
+2. Information We Collect
+The App collects the following information:
+- Camera access: Required to scan QR codes and barcodes
+- Scan history: Stored locally on your device
+- Device vibration: To provide haptic feedback
+- No personal data is collected or transmitted
+
+3. How We Use Information
+We use collected information for:
+- Scanning QR codes and barcodes
+- Storing your scan history locally
+- Providing vibration/sound feedback
+- Improving app performance
+
+4. Data Storage
+- All scan data is stored locally on your device using Room database
+- No data is uploaded to external servers
+- Your scans are not shared with any third parties
+- You can clear your history at any time in Settings
+
+5. Third-Party Services
+This App does not integrate with third-party analytics or tracking services. We do not share your data with external parties.
+
+6. Security
+We implement industry-standard security practices:
+- Local storage encryption via Android's built-in security
+- HTTPS for any future cloud features (not currently used)
+- No sensitive data stored in preferences
+
+7. User Rights
+You have the right to:
+- Access your scan history
+- Delete individual scans
+- Clear all history
+- Revoke camera permission at any time
+
+8. Children's Privacy
+This App is not intended for children under 13. We do not knowingly collect information from children.
+
+9. Changes to Privacy Policy
+We may update this policy. Changes will be posted with an updated effective date.
+
+10. Contact Us
+For privacy inquiries, please contact us through the app or visit our website.
+
+---
+Data Safety Summary for Google Play Store:
+
+PERMISSIONS:
+- Camera: Required for scanning QR codes and barcodes
+- Vibrate: Optional, for haptic feedback
+- Read/Write External Storage: For CSV export (scoped storage compliant)
+- Internet: For future features (currently not used)
+
+DATA COLLECTION:
+- NO personal data collected
+- NO analytics or tracking
+- NO crash reporting (default)
+- NO advertising data collection
+
+DATA SECURITY:
+- All data stored locally using encrypted Room database
+- No data transmission to external servers
+- Users can delete history at any time
+- Standard Android security practices applied
+
